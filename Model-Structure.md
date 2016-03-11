@@ -1,0 +1,1 @@
+![Database Structure](https://github.com/energyPATHWAYS/energyPATHWAYS/blob/master/DB%20structure%20without%20system%20tables.png)
