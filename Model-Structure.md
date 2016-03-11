@@ -6,5 +6,5 @@ The EnergyPATHWAYS model is divided neatly into a demand and supply side with da
 
 # Supply Side
 
-# EnergyPATHWAYS Database
+# Database
 ![Database Structure](https://github.com/energyPATHWAYS/energyPATHWAYS/blob/master/DB%20structure%20without%20system%20tables.png)
